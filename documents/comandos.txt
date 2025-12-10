@@ -1,0 +1,10 @@
+Nivel_estudios
+Genero
+curp
+rfc
+
+
+COMANDOS PARA ELIMINAR LINK ADJUNTOS Y REAHACER
+rmdir /s /q public\storage
+
+php artisan storage:link

@@ -1,0 +1,57 @@
+id,centro_universitario_id,division,,,,,,,,,,Siglas,id
+1,1,División de Tecnología y Procesos,,,,,,,,,,CUAAD,1
+2,1,División de Diseño y Proyectos,,,,,,,,,,CUALTOS,2
+3,1,División de Artes y Humanidades,,,,,,,,,,CUCBA,3
+4,2,División de Ciencias Biomédicas,,,,,,,,,,CUCEA,4
+5,2,División de Ciencias Sociales y de la Cultura,,,,,,,,,,CUCEI,5
+6,2,División de Ciencias Agropecuarias e Ingenierías,,,,,,,,,,CUCHAPALA,6
+7,3,División de Ciencias Biológicas y Ambientales,,,,,,,,,,CUCIENEGA,7
+8,3,División de Ciencias Agronómicas,,,,,,,,,,CUCOSTA,8
+9,3,División de Ciencias Veterinarias,,,,,,,,,,CUCS,9
+10,4,División de Economía y Sociedad,,,,,,,,,,CUCSH,10
+11,4,División de Gestión Empresarial,,,,,,,,,,CUCSUR,11
+12,4,División de Contaduría,,,,,,,,,,CUGDL,12
+13,5,División de Ciencias Básicas,,,,,,,,,,CULAGOS,13
+14,5,División de Ingenierías,,,,,,,,,,CUNORTE,14
+15,5,División de Tecnologías para la Integración Ciber-Humana,,,,,,,,,,CUSUR,15
+16,6,"División de Cultura, Arte y Sociedad",,,,,,,,,,CUTLAJOMULCO,16
+17,6,División Sostenibilidad y Tecnologías,,,,,,,,,,CUTLAQUEPAQUE,17
+18,6,División Salud y Bienestar,,,,,,,,,,CUTONALA,18
+19,7,División de Desarrollo Bio-Tecnológico,,,,,,,,,,CUVALLES,19
+20,7,División de Estudios Jurídicos y Sociales,,,,,,,,,,UDGPLUS,20
+21,7,División de Ciencias Económico-Administrativas,,,,,,,,,,,
+22,8,División de Estudios Sociales y Económicos,,,,,,,,,,,
+23,8,División de Ciencias Biológicas y de la Salud,,,,,,,,,,,
+24,8,División de Ingenierías,,,,,,,,,,,
+25,9,División de Disciplinas Básicas para la Salud,,,,,,,,,,,
+26,9,División de Disciplinas Clínicas,,,,,,,,,,,
+27,9,"División de Disciplinas, Desarrollo, Promoción y Preservación de la Salud",,,,,,,,,,,
+28,10,División de Estudios Políticos y Sociales,,,,,,,,,,,
+29,10,División de Estudios Históricos y Humanos,,,,,,,,,,,
+30,10,División de Estudios Jurídicos,,,,,,,,,,,
+31,10,División de Estudios de la Cultura,,,,,,,,,,,
+32,10,División de Estudios de Estado y Sociedad,,,,,,,,,,,
+33,11,División de Estudios Sociales y Económicos,,,,,,,,,,,
+34,11,División de Desarrollo Regional,,,,,,,,,,,
+35,12,División de Ingenierías,,,,,,,,,,,
+36,12,División de Estudios Sociales y Económicos,,,,,,,,,,,
+37,13,División de Estudios de la Biodiversidad e Innovación Tecnológica,,,,,,,,,,,
+38,13,División de Estudios de la Cultura Regional,,,,,,,,,,,
+39,14,División de Cultura y Sociedad,,,,,,,,,,,
+40,14,División de Ciencia y Tecnología,,,,,,,,,,,
+41,15,"División de Ciencias Exactas, Naturales y Tecnológicas",,,,,,,,,,,
+42,15,División de Ciencias Sociales y Humanidades,,,,,,,,,,,
+43,15,División de Ciencias de la Salud,,,,,,,,,,,
+44,16,División de Ciencias de la Salud,,,,,,,,,,,
+45,16,División de Ciencias Básicas e Ingenierías,,,,,,,,,,,
+46,16,División de Ciencias Sociales y Humanidades,,,,,,,,,,,
+47,17,División de Ciencias Básicas e Ingenierías,,,,,,,,,,,
+48,17,División de Ciencias Sociales y Humanidades,,,,,,,,,,,
+49,18,División de Ciencias de la Salud,,,,,,,,,,,
+50,18,"División de Ciencias Sociales, Jurídicas y Humanas",,,,,,,,,,,
+51,18,División de Ingenierías e Innovación Tecnológica,,,,,,,,,,,
+52,18,"División de Ciencias Económicas, Empresa y Gobierno",,,,,,,,,,,
+53,19,División de Estudios Científicos y Tecnológicos,,,,,,,,,,,
+54,19,División de Estudios Económicos y Sociales,,,,,,,,,,,
+55,19,División de Estudios de la Salud,,,,,,,,,,,
+56,20,Division deAmbientes Virtuales,,,,,,,,,,,
